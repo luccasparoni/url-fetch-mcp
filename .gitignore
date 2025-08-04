@@ -1,0 +1,8 @@
+# Virtual environment
+mcp-venv/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
